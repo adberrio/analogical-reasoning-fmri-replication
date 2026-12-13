@@ -1,0 +1,4 @@
+set,set,cluster,cluster,cluster,cluster,peak,peak,peak,peak,peak,,,
+p,c,p(FWE-corr),p(FDR-corr),equivk,p(unc),p(FWE-corr),p(FDR-corr),T,equivZ,p(unc),x,y,z {mm}
+0.002,2,0.001,0.027,5,0.014,0.003,0.205,  7.47, 5.54,0.000, 2,-66,50
+,,0.015,0.231,1,0.231,0.017,0.398,  6.86, 5.25,0.000,38,-66,36
