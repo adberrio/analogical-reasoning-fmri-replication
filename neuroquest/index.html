@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071124">
+<title>NEUROQUEST | The Analogy Challenge</title>
+<meta name="description" content="An interactive illustrated analogy game and 3D brain explorer accompanying Alexander Berrio's fMRI replication project.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient"></div>
+<header class="site-head">
+  <a class="wordmark" href="#home"><span class="mark">NQ</span><span>NEURO<span class="accent">QUEST</span><small>THE RELATIONSHIP LAB</small></span></a>
+  <div class="head-tools"><span class="edition">TMU · GIMBC · 2026</span><a class="tiny-link" href="cardboard.html">PHONE VR <span>↗</span></a></div>
+</header>
+<main>
+<section class="screen is-on" id="home">
+  <div class="eyebrow"><span class="led"></span> IMMERSIVE COGNITIVE ARCADE</div>
+  <div class="home-grid">
+    <div class="home-copy">
+      <h1>THINK BEYOND<br><em>THE OBVIOUS.</em></h1>
+      <p>Eight visual puzzles. Two kinds of judgment. One brain to unlock. Follow the relationship, resist the distractors, and explore a genuine group-level fMRI result.</p>
+      <div class="buttons"><button class="cta" id="startMission">START MISSION <b>→</b></button><a class="secondary-button" href="cardboard.html">ENTER PHONE VR</a></div>
+      <div class="mini-facts"><div><strong>08</strong><small>CHALLENGES</small></div><div><strong>02</strong><small>TASK TYPES</small></div><div><strong>3D</strong><small>BRAIN VAULT</small></div></div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-grid"></div><div class="hero-scanline"></div>
+      <div class="orb orb-a"></div><div class="orb orb-b"></div>
+      <div class="hero-graphic" aria-hidden="true"><span class="one">A</span><span class="relation">:</span><span class="two">B</span><span class="bridge">::</span><span class="three">C</span><span class="relation">:</span><span class="four">?</span></div>
+      <div class="floating-label">RELATIONAL THINKING<br><span>≠ OBJECT MATCHING</span></div>
+    </div>
+  </div>
+  <div class="scope-line">Educational challenge inspired by analogical reasoning research, not the published test items.</div>
+</section>
+
+<section class="screen" id="mission" aria-label="Visual reasoning challenge">
+  <div class="section-banner"><div><div class="eyebrow">FIELD MISSION / COGNITIVE TRIALS</div><h2 id="missionTitle">REASONING CHALLENGE</h2></div><div class="meter"><small id="roundText">ROUND 1/8</small><strong id="scoreText">0 PTS</strong></div></div>
+  <div class="progress-track"><div id="progressFill"></div></div>
+  <div class="question-wrap">
+    <div class="question-meta"><span id="taskType" class="tasktype">SEMANTIC JUDGMENT</span><span id="timeText">0.0 S</span></div>
+    <h3 id="questionText"></h3><p class="question-instruction" id="questionHint"></p>
+    <div class="answers" id="answers" aria-label="Picture answer options"></div>
+    <div class="feedback" id="feedback" hidden><strong id="feedbackTitle"></strong><span id="feedbackBody"></span></div>
+    <div class="question-actions"><span class="soft-note">Choose one picture. Every image is an original illustration.</span><button class="cta small" id="nextRound" hidden>NEXT CHALLENGE →</button></div>
+  </div>
+</section>
+
+<section class="screen" id="complete" aria-label="Game results">
+  <div class="eyebrow gold">MISSION DEBRIEF</div><h2 class="headline">YOU UNLOCKED<br><em>THE NEURAL VAULT.</em></h2>
+  <div class="stats"><div><small>ACCURACY</small><strong id="accuracyVal">—</strong></div><div><small>MEDIAN RESPONSE</small><strong id="medianVal">—</strong></div><div><small>TOTAL POINTS</small><strong id="totalVal">—</strong></div></div>
+  <div class="chart-card"><div class="chart-top"><h3>RESPONSE TIME BY TRIAL</h3><span><i class="keycolor teal"></i> Semantic <i class="keycolor gold"></i> Analogy</span></div><canvas id="responseChart" width="1100" height="330" role="img" aria-label="Response-time bar chart by question"></canvas><p>These are your gameplay measurements only; task types were not matched for difficulty and results cannot indicate individual neural activity.</p></div>
+  <div class="buttons result-buttons"><button class="cta" id="unlockBrain">EXPLORE THE 3D BRAIN →</button><button class="secondary-button buttonish" id="replay">PLAY AGAIN</button><button class="secondary-button buttonish" id="exportCSV">EXPORT SCORES</button></div>
+</section>
+
+<section class="screen" id="vault" aria-label="Interactive 3D anatomical brain">
+  <div class="section-banner"><div><div class="eyebrow">UNLOCKED / NEUROSCIENCE VAULT</div><h2>EXPLORE THE <em>3D BRAIN.</em></h2></div><div class="vault-label">30 PARTICIPANTS · SPM25 · FWE .05</div></div>
+  <div class="vault-grid">
+    <div class="brain-stage">
+      <div class="brain-stage-top"><span class="led"></span> INTERACTIVE ANATOMICAL SURFACE <span class="live">LIVE ROTATION</span></div>
+      <canvas id="brainCanvas" aria-label="Rotatable three-dimensional brain with schematic peak markers"></canvas>
+      <div class="brain-fallback" id="brainFallback" hidden>The 3D viewer requires WebGL and a connection to load its graphics library. The findings remain available in the panel beside it.</div>
+      <div class="brain-controls"><button id="rotateToggle">PAUSE ROTATION</button><button id="zoomIn">＋ ZOOM</button><button id="zoomOut">－ ZOOM</button><button id="resetView">RESET</button></div>
+      <div class="brain-instructions">Drag to rotate · pinch or use zoom controls · select a peak to inspect its statistics.</div>
+    </div>
+    <aside class="brain-data">
+      <div class="source-label">ANALOGY &gt; SEMANTIC · SECOND-LEVEL TEST</div>
+      <h3>THE TWO SIGNIFICANT PEAKS</h3>
+      <button class="peak-btn chosen" data-peak="0"><span class="peak-identifier">01</span><span><strong>Precuneus (atlas label)</strong><small>MNI (2, −66, 50)</small></span><span class="peak-light"></span></button>
+      <button class="peak-btn" data-peak="1"><span class="peak-identifier">02</span><span><strong>Right cerebral white matter</strong><small>MNI (38, −66, 36)</small></span><span class="peak-light cyan"></span></button>
+      <div class="peak-report" id="peakReport"></div>
+      <div class="caution"><strong>IMPORTANT SCIENTIFIC LIMITATION</strong><p>The 3D brain is a stylized anatomical model. Its glowing pins are illustrative markers, not a reconstruction of the six significant voxels or your MRI statistical volume. The numbers come from your actual group-level SPM25 analysis. Playing the game does not measure the visitor's brain.</p></div>
+      <a class="external" href="https://github.com/adberrio/analogical-reasoning-fmri-replication" target="_blank" rel="noopener">VIEW THE ACTUAL FMRI ANALYSIS ↗</a>
+    </aside>
+  </div>
+  <div class="buttons"><button class="secondary-button buttonish" id="backToScores">← YOUR SCORES</button><a class="cta" href="cardboard.html">TRY PHONE VR →</a></div>
+</section>
+</main>
+<footer><strong>NEUROQUEST</strong> · Interactive educational companion to <i>Neural Activity During Analogical Reasoning: A Partial Group-Level fMRI Replication of Whitaker et al. (2018)</i> · Alexander Berrio · Taipei Medical University · <a href="https://doi.org/10.1111/desc.12531">Original study</a></footer>
+<script src="art.js"></script><script src="game.js"></script><script type="module" src="brain.js"></script>
+</body></html>
