@@ -63,7 +63,7 @@ Regarding the comparison between my results and those of Whitaker et al. (2018),
 
 Also, it is worth mentioning that I did not measure the spatial overlap between the two maps.
 
-![Mango three-view visualization of the thresholded Analogy > Semantic contrast](figures/Mango_Three_View_FWE05.webp)
+![Mango three-view visualization of the thresholded Analogy > Semantic contrast](Mango_Three_View_FWE05.webp)
 
 *Figure 1. Whole-brain FWE-corrected Analogy > Semantic activation in 30 participants, visualized on an MNI anatomical template in Mango (voxel-level pFWE < .05, k = 0).*
 
@@ -72,7 +72,7 @@ Also, it is worth mentioning that I did not measure the spatial overlap between 
 - `run_analogy_secondlevel.m`: This was the MATLAB/SPM script I used for the second-level analysis.
 - `selected30.csv`: Contains the indices of the 30 selected volumes and their corresponding participant IDs.
 - `SPM_results_table.csv`: This file contains the statistical table I exported from SPM using the whole-brain FWE threshold reported above.
-- `figures/Mango_Three_View_FWE05.webp`: Here you can see the screenshot of my results in Mango (for documentation only).
+- `Mango_Three_View_FWE05.webp`: Here you can see the screenshot of my results in Mango (for documentation only).
 
 ## Interpretation and limitations
 
